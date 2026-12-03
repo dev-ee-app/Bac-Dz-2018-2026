@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ألوان مشتركة -->
+    <color name="primary">#1E5AF0</color>
+    <color name="primaryDark">#123EAD</color>
+    <color name="accent">#F59E0B</color>
+    <color name="green">#0E9F6E</color>
+    <color name="red">#DC2626</color>
+    <color name="white">#FFFFFF</color>
+    <color name="stream_sci">#0E9F6E</color>
+    <color name="stream_math">#1E5AF0</color>
+    <color name="stream_tech">#7C3AED</color>
+    <color name="badge_green">#E7F7EF</color>
+    <color name="badge_amber">#FEF3E2</color>
+    <color name="badge_blue">#E8EFFF</color>
+
+    <!-- الوضع النهاري -->
+    <color name="light_pageBg">#F3F6FB</color>
+    <color name="light_cardBg">#FFFFFF</color>
+    <color name="light_textMain">#0F172A</color>
+    <color name="light_textSub">#64748B</color>
+    <color name="light_divider">#E2E8F0</color>
+    <color name="light_chipBg">#EEF2FF</color>
+    <color name="light_headerStart">#1E5AF0</color>
+    <color name="light_headerEnd">#4F8CFF</color>
+    <color name="light_iconSub">#3B82F6</color>
+    <color name="light_navInactive">#94A3B8</color>
+
+    <!-- الوضع الليلي -->
+    <color name="dark_pageBg">#0B1220</color>
+    <color name="dark_cardBg">#16213B</color>
+    <color name="dark_textMain">#E6EDF7</color>
+    <color name="dark_textSub">#94A3B8</color>
+    <color name="dark_divider">#26334F</color>
+    <color name="dark_chipBg">#1E2A44</color>
+    <color name="dark_headerStart">#101A2E</color>
+    <color name="dark_headerEnd">#1B2A4A</color>
+    <color name="dark_iconSub">#5B8DEF</color>
+    <color name="dark_navInactive">#5B6B8C</color>
+</resources>

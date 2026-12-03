@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- سمات قابلة للتغيير حسب الوضع (نهاري / ليلي) -->
+    <attr name="pageBg" format="color" />
+    <attr name="cardBg" format="color" />
+    <attr name="textMain" format="color" />
+    <attr name="textSub" format="color" />
+    <attr name="divider" format="color" />
+    <attr name="chipBg" format="color" />
+    <attr name="headerStart" format="color" />
+    <attr name="headerEnd" format="color" />
+    <attr name="iconSub" format="color" />
+    <attr name="navInactive" format="color" />
+</resources>
