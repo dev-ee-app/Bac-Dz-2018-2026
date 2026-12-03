@@ -39,7 +39,7 @@ jobs:
       - name: Create signing keystore
         run: |
           keytool -genkeypair -v \
-            -keystore release-key.jks -alias bacprep \
+            -keystore app/release-key.jks -alias bacprep \
             -keyalg RSA -keysize 2048 -validity 10000 \
             -storepass bacprep2026 -keypass bacprep2026 \
             -dname "CN=Bac Dz 2018-2026, OU=Dev, O=dev-ee-app, L=Algiers, C=DZ"
