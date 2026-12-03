@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/root_pomodoro"
+    android:background="?attr/pageBg">
+    <include layout="@layout/toolbar" android:id="@+id/toolbar" />
+    <ScrollView
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:fillViewport="true"
+        android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="center_horizontal"
+            android:padding="16dp">
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center"
+                android:layout_marginTop="8dp">
+                <TextView android:id="@+id/chip_25"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_chip_selected" android:text="25/5"
+                    android:textColor="@color/white" android:textSize="13sp" android:textStyle="bold"
+                    android:paddingStart="18dp" android:paddingEnd="18dp"
+                    android:paddingTop="8dp" android:paddingBottom="8dp" />
+                <TextView android:id="@+id/chip_50"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:background="@drawable/bg_chip" android:text="50/10"
+                    android:textColor="?attr/textMain" android:textSize="13sp" android:textStyle="bold"
+                    android:layout_marginStart="10dp"
+                    android:paddingStart="18dp" android:paddingEnd="18dp"
+                    android:paddingTop="8dp" android:paddingBottom="8dp" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:layout_width="260dp" android:layout_height="260dp"
+                android:layout_marginTop="24dp">
+                <dz.bacprep.app.CircleProgressView
+                    android:id="@+id/progress_view"
+                    android:layout_width="260dp" android:layout_height="260dp" />
+                <LinearLayout
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:orientation="vertical" android:gravity="center">
+                    <TextView android:id="@+id/tv_pomo_mode"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/pomodoro_mode_work"
+                        android:textColor="?attr/textSub" android:textSize="14sp" />
+                    <TextView android:id="@+id/tv_pomo_time"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="25:00" android:textSize="52sp" android:textStyle="bold"
+                        android:textColor="?attr/textMain" />
+                </LinearLayout>
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center"
+                android:layout_marginTop="24dp">
+                <Button android:id="@+id/btn_pomo_start"
+                    android:layout_width="170dp" android:layout_height="@dimen/btn_height"
+                    android:background="@drawable/bg_btn_primary"
+                    android:text="@string/pomodoro_start" android:textColor="@color/white"
+                    android:textSize="15sp" android:textStyle="bold" />
+                <Button android:id="@+id/btn_pomo_reset"
+                    android:layout_width="120dp" android:layout_height="@dimen/btn_height"
+                    android:background="@drawable/bg_btn_secondary"
+                    android:text="@string/pomodoro_reset" android:textColor="?attr/textMain"
+                    android:textSize="15sp" android:layout_marginStart="10dp" />
+            </LinearLayout>
+
+            <TextView android:id="@+id/tv_pomo_cycles"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="?attr/textSub" android:textSize="13sp"
+                android:layout_marginTop="16dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

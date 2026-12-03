@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/root_browse"
+    android:background="?attr/pageBg">
+    <include layout="@layout/toolbar" android:id="@+id/toolbar" />
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/bg_card"
+        android:layout_marginStart="12dp" android:layout_marginEnd="12dp"
+        android:layout_marginTop="8dp"
+        android:padding="16dp">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/tv_browse_emoji"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="26sp" />
+            <LinearLayout
+                android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:orientation="vertical"
+                android:layout_marginStart="12dp">
+                <TextView android:id="@+id/tv_browse_stream"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="19sp" android:textStyle="bold" android:textColor="?attr/textMain" />
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/browse_title"
+                    android:textSize="12sp" android:textColor="?attr/textSub" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <GridView android:id="@+id/grid_subjects"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:numColumns="2" android:stretchMode="columnWidth"
+        android:verticalSpacing="8dp" android:horizontalSpacing="8dp"
+        android:layout_marginTop="10dp" android:paddingStart="8dp" android:paddingEnd="8dp"
+        android:scrollbars="none" android:listSelector="@android:color/transparent" />
+
+    <HorizontalScrollView
+        android:id="@+id/scroll_subjects"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:scrollbars="none" android:layout_marginTop="12dp">
+        <LinearLayout android:id="@+id/ll_subjects"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="12dp" android:paddingEnd="12dp" />
+    </HorizontalScrollView>
+
+    <HorizontalScrollView
+        android:id="@+id/scroll_years"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:scrollbars="none" android:layout_marginTop="8dp">
+        <LinearLayout android:id="@+id/ll_years"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingStart="12dp" android:paddingEnd="12dp" />
+    </HorizontalScrollView>
+
+    <ListView android:id="@+id/list_exams"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null" android:dividerHeight="0dp"
+        android:paddingTop="6dp" android:paddingBottom="16dp"
+        android:clipToPadding="false"
+        android:listSelector="@android:color/transparent"
+        android:scrollbars="none" />
+    <TextView android:id="@+id/tv_empty_browse"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:gravity="center"
+        android:text="@string/no_results" android:textColor="?attr/textSub"
+        android:textSize="14sp" android:visibility="gone" />
+</LinearLayout>
