@@ -34,7 +34,7 @@ object Downloader {
     fun isDownloaded(ctx: Context, exam: Exam, solution: Boolean): Boolean =
         examFile(ctx, exam, solution).exists()
 
-    // —— الملفات المضمّنة داخل التطبيق (assets/pdfs) — تعمل دون إنترنت نهائياً ——
+    // ——— الملفات المضمّنة داخل التطبيق (assets/pdfs) — تعمل دون إنترنت نهائياً ———
 
     private var bundledCache: HashSet<String>? = null
 
