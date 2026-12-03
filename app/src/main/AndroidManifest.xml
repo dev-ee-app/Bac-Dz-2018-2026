@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".BrowseActivity" android:exported="false" />
+        <activity android:name=".ExamDetailActivity" android:exported="false" />
+        <activity android:name=".PdfViewerActivity" android:exported="false" />
+        <activity android:name=".SearchActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".FavoritesActivity" android:exported="false" />
+        <activity android:name=".PomodoroActivity" android:exported="false" android:screenOrientation="portrait" />
+        <activity android:name=".TasksActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".LibraryActivity" android:exported="false" />
+        <activity android:name=".SettingsActivity" android:exported="false" />
+
+        <!-- مزوّد داخلي لفتح ملفات PDF من التطبيق نفسه عبر تطبيقات خارجية -->
+        <provider
+            android:name=".PdfProvider"
+            android:authorities="dz.bacprep.app.pdf"
+            android:exported="false"
+            android:grantUriPermissions="true" />
+
+        <!-- تذكير يومي بالمراجعة -->
+        <receiver android:name=".ReminderReceiver" android:exported="false" />
+    </application>
+</manifest>

@@ -1,0 +1,63 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+// ===== التوقيع: ضع keystore.properties بجانب هذا الملف ثم اضغط ./gradlew assembleRelease =====
+// محتوى الملف:
+// storeFile=release-key.jks
+// storePassword=...
+// keyAlias=...
+// keyPassword=...
+def keystorePropsFile = rootProject.file("keystore.properties")
+
+android {
+    namespace 'dz.bacprep.app'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId "dz.bacprep.app"
+        minSdk 24
+        targetSdk 36
+        versionCode 10
+        versionName "1.4.1"
+        resValue "string", "app_version", "1.4.1"
+    }
+
+    signingConfigs {
+        if (keystorePropsFile.exists()) {
+            def keystoreProps = new Properties()
+            keystorePropsFile.withInputStream { keystoreProps.load(it) }
+            release {
+                storeFile file(keystoreProps['storeFile'])
+                storePassword keystoreProps['storePassword']
+                keyAlias keystoreProps['keyAlias']
+                keyPassword keystoreProps['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            shrinkResources false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            if (keystorePropsFile.exists()) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+// التطبيق لا يعتمد على أي مكتبات خارجية (Framework فقط)
+// لذلك يُبنى بنجاح حتى في بيئة Termux بدون تنزيل تبعيات
+dependencies {
+}
