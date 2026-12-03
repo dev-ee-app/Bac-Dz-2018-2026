@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/root_library"
+    android:background="?attr/pageBg">
+    <include layout="@layout/toolbar" android:id="@+id/toolbar" />
+    <Button android:id="@+id/btn_import"
+        android:layout_width="match_parent" android:layout_height="@dimen/btn_height"
+        android:background="@drawable/bg_btn_primary"
+        android:text="@string/library_import" android:textColor="@color/white"
+        android:textSize="15sp" android:textStyle="bold"
+        android:layout_marginStart="16dp" android:layout_marginEnd="16dp"
+        android:layout_marginTop="8dp" />
+    <ListView android:id="@+id/list_library"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@null" android:dividerHeight="0dp"
+        android:paddingTop="10dp" android:paddingBottom="16dp"
+        android:clipToPadding="false"
+        android:listSelector="@android:color/transparent" />
+    <TextView android:id="@+id/tv_empty_library"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:gravity="center"
+        android:text="@string/library_empty" android:textColor="?attr/textSub"
+        android:textSize="14sp" android:visibility="gone" />
+</LinearLayout>
