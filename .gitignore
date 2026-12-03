@@ -1,0 +1,25 @@
+# Android / Gradle
+*.iml
+.gradle/
+local.properties
+.idea/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# مفاتيح التوقيع (لا ترفع أبداً)
+keystore.properties
+release-key.jks
+*.keystore
+*.jks
+
+# أصول تُولَّد تلقائياً عبر tools/prepare_assets.py
+app/src/main/assets/pdfs/
+app/src/main/assets/fonts/*.ttf
+gradle/wrapper/gradle-wrapper.jar
+
+# بايثون
+__pycache__/
+*.pyc
