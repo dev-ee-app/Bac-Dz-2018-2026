@@ -1,0 +1,76 @@
+name: Build APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    tags: [ 'v*' ]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install Python deps
+        run: pip install pillow
+
+      - name: Generate launcher icons (legacy PNGs)
+        run: python tools/gen_icons.py
+
+      - name: Prepare assets (content.json + all PDFs + font + wrapper jar)
+        run: python tools/prepare_assets.py
+
+      - name: Create signing keystore
+        run: |
+          keytool -genkeypair -v \
+            -keystore release-key.jks -alias bacprep \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass bacprep2026 -keypass bacprep2026 \
+            -dname "CN=Bac Dz 2018-2026, OU=Dev, O=dev-ee-app, L=Algiers, C=DZ"
+          cat > keystore.properties <<'EOF'
+          storeFile=release-key.jks
+          storePassword=bacprep2026
+          keyAlias=bacprep
+          keyPassword=bacprep2026
+          EOF
+
+      - name: Build release APK
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleRelease --no-daemon
+
+      - name: Rename APK
+        run: |
+          mkdir -p dist
+          cp app/build/outputs/apk/release/app-release.apk dist/BacAlgerie-v1.4.1-full-offline.apk
+          ls -la dist/
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: BacAlgerie-v1.4.1-full-offline
+          path: dist/BacAlgerie-v1.4.1-full-offline.apk
+          retention-days: 30
+
+      - name: Create GitHub Release (tags only)
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/BacAlgerie-v1.4.1-full-offline.apk
+          generate_release_notes: true
