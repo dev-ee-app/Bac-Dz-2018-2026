@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/root_main"
+    android:background="?attr/pageBg">
+
+    <FrameLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/bg_header">
+        <LinearLayout
+            android:id="@+id/header_main"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp" android:paddingEnd="20dp"
+            android:paddingBottom="24dp" android:paddingTop="16dp">
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/home_greeting"
+                android:textSize="24sp" android:textStyle="bold" android:textColor="@color/white" />
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/home_subtitle"
+                android:textSize="14sp" android:textColor="#DBEAFE"
+                android:layout_marginTop="4dp" />
+            <TextView
+                android:id="@+id/tv_stats"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_white_alpha"
+                android:textColor="@color/white" android:textSize="13sp"
+                android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:paddingTop="6dp" android:paddingBottom="6dp" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <ScrollView
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="16dp" android:paddingBottom="16dp">
+
+            <LinearLayout
+                android:id="@+id/click_search"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:background="@drawable/bg_search"
+                android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:paddingTop="13dp" android:paddingBottom="13dp">
+                <ImageView
+                    android:layout_width="22dp" android:layout_height="22dp"
+                    android:src="@drawable/ic_search" android:tint="?attr/textSub"
+                    android:contentDescription="search" />
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="@string/home_search_hint"
+                    android:textSize="14sp" android:textColor="?attr/textSub"
+                    android:layout_marginStart="10dp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/section_streams"
+                android:textSize="18sp" android:textStyle="bold"
+                android:textColor="?attr/textMain"
+                android:layout_marginTop="20dp" android:layout_marginBottom="6dp" />
+            <GridView
+                android:id="@+id/grid_streams"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:numColumns="3" android:stretchMode="columnWidth"
+                android:verticalSpacing="6dp" android:horizontalSpacing="6dp"
+                android:scrollbars="none" android:listSelector="@android:color/transparent" />
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/section_tools"
+                android:textSize="18sp" android:textStyle="bold"
+                android:textColor="?attr/textMain"
+                android:layout_marginTop="14dp" android:layout_marginBottom="6dp" />
+            <GridView
+                android:id="@+id/grid_tools"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:numColumns="4" android:stretchMode="columnWidth"
+                android:verticalSpacing="6dp" android:horizontalSpacing="6dp"
+                android:scrollbars="none" android:listSelector="@android:color/transparent" />
+        </LinearLayout>
+    </ScrollView>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="?attr/divider" />
+    <LinearLayout
+        android:id="@+id/nav_bar"
+        android:layout_width="match_parent" android:layout_height="60dp"
+        android:orientation="horizontal" android:background="?attr/cardBg">
+
+        <LinearLayout style="@style/NavItem" android:id="@+id/nav_home">
+            <ImageView android:id="@+id/nav_home_icon" style="@style/NavItemIcon" android:src="@drawable/ic_home" />
+            <TextView android:id="@+id/nav_home_label" style="@style/NavItemLabel" android:text="@string/nav_home" />
+        </LinearLayout>
+        <LinearLayout style="@style/NavItem" android:id="@+id/nav_browse">
+            <ImageView android:id="@+id/nav_browse_icon" style="@style/NavItemIcon" android:src="@drawable/ic_book" />
+            <TextView android:id="@+id/nav_browse_label" style="@style/NavItemLabel" android:text="@string/nav_browse" />
+        </LinearLayout>
+        <LinearLayout style="@style/NavItem" android:id="@+id/nav_favorites">
+            <ImageView android:id="@+id/nav_favorites_icon" style="@style/NavItemIcon" android:src="@drawable/ic_star_outline" />
+            <TextView android:id="@+id/nav_favorites_label" style="@style/NavItemLabel" android:text="@string/nav_favorites" />
+        </LinearLayout>
+        <LinearLayout style="@style/NavItem" android:id="@+id/nav_library">
+            <ImageView android:id="@+id/nav_library_icon" style="@style/NavItemIcon" android:src="@drawable/ic_folder" />
+            <TextView android:id="@+id/nav_library_label" style="@style/NavItemLabel" android:text="@string/nav_library" />
+        </LinearLayout>
+        <LinearLayout style="@style/NavItem" android:id="@+id/nav_settings">
+            <ImageView android:id="@+id/nav_settings_icon" style="@style/NavItemIcon" android:src="@drawable/ic_settings" />
+            <TextView android:id="@+id/nav_settings_label" style="@style/NavItemLabel" android:text="@string/nav_settings" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
