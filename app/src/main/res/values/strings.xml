@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">بكالوريا الجزائر</string>
+    <string name="app_version">1.0.0</string>
+
+    <!-- التنقل -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_browse">تصفح</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_library">مكتبتي</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- الرئيسية -->
+    <string name="home_greeting">أهلاً بك 👋</string>
+    <string name="home_subtitle">استعد لبكالوريا 2026 بمنهجية فعّالة</string>
+    <string name="home_search_hint">ابحث عن موضوع أو سنة أو مادة…</string>
+    <string name="section_streams">الشعب</string>
+    <string name="section_tools">أدوات الدراسة</string>
+    <string name="tool_pomodoro">مؤقّت التركيز</string>
+    <string name="tool_tasks">مهام المراجعة</string>
+    <string name="tool_library">مكتبتي</string>
+    <string name="tool_favorites">المفضلة</string>
+
+    <!-- التصفح -->
+    <string name="browse_title">موضوعات البكالوريا</string>
+    <string name="filter_all">الكل</string>
+    <string name="back_to_subjects">المواد</string>
+    <string name="filter_session">الدورة</string>
+    <string name="session_main">عادية</string>
+    <string name="session_catchup">استدراكية</string>
+    <string name="no_results">لا توجد موضوعات مطابقة للفلاتر المحددة</string>
+    <string name="empty_list">القائمة فارغة</string>
+
+    <!-- التفاصيل -->
+    <string name="detail_title">تفاصيل الموضوع</string>
+    <string name="open_exam">فتح الموضوع</string>
+    <string name="open_solution">الحل النموذجي</string>
+    <string name="download_offline">تنزيل للعمل دون اتصال</string>
+    <string name="downloaded_offline">متوفر دون اتصال ✓</string>
+    <string name="mark_done">تمت الدراسة</string>
+    <string name="marked_done">تمت الدراسة ✓</string>
+    <string name="not_available">غير متوفر حالياً</string>
+    <string name="downloading">جارٍ التنزيل…</string>
+    <string name="download_complete">تم التنزيل بنجاح</string>
+    <string name="download_failed">فشل التنزيل، تحقق من اتصالك بالإنترنت</string>
+    <string name="open_externally">فتح بتطبيق خارجي</string>
+
+    <!-- العارض -->
+    <string name="viewer_title">عارض PDF</string>
+    <string name="page_indicator">صفحة %1$d من %2$d</string>
+    <string name="loading_pdf">جارٍ تحميل الملف…</string>
+    <string name="loading_pdf_pct">جارٍ تحميل الملف… %1$d%%</string>
+    <string name="error_pdf">تعذّر فتح الملف</string>
+    <string name="pdf_error_retry">تعذّر تحميل الملف (%1$s) — اضغط هنا للمحاولة مجدداً</string>
+    <string name="pdf_error_offline">الملف غير متوفر دون اتصال — افتحه مرة بتوصيل الهاتف بالإنترنت ليُحفظ</string>
+
+    <!-- البحث والمفضلة -->
+    <string name="search_title">البحث</string>
+    <string name="search_empty">اكتب كلمة للبحث في جميع الموضوعات…</string>
+    <string name="favorites_title">المفضلة</string>
+    <string name="favorites_empty">لم تُضف أي موضوع بعد\nاضغط على النجمة ★ لإضافته هنا</string>
+
+    <!-- بومودورو -->
+    <string name="pomodoro_title">مؤقّت التركيز</string>
+    <string name="pomodoro_mode_work">جلسة تركيز</string>
+    <string name="pomodoro_mode_break">استراحة</string>
+    <string name="pomodoro_start">ابدأ</string>
+    <string name="pomodoro_pause">إيقاف مؤقت</string>
+    <string name="pomodoro_reset">إعادة</string>
+    <string name="pomodoro_completed">أحسنت! أتممت الجلسة 🎉</string>
+    <string name="pomodoro_cycles">جلسات مكتملة اليوم: %1$d</string>
+
+    <!-- المهام -->
+    <string name="tasks_title">مهام المراجعة</string>
+    <string name="tasks_add_hint">مهمة جديدة… مثال: حل موضوع فيزياء 2023</string>
+    <string name="tasks_add">إضافة</string>
+    <string name="tasks_empty">لا توجد مهام بعد\nأضف أول مهمة مراجعة الآن</string>
+
+    <!-- المكتبة -->
+    <string name="library_title">مكتبتي</string>
+    <string name="library_import">استيراد PDF</string>
+    <string name="library_empty">مكتبتك فارغة\nنزّل الموضوعات أو استورد ملفات PDF من جهازك</string>
+    <string name="library_imported">تم الاستيراد بنجاح</string>
+    <string name="confirm_delete">حذف الملف؟\nلن يمكنك استعادته.</string>
+    <string name="delete">حذف</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- الإعدادات -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_dark">الوضع الليلي</string>
+    <string name="settings_dark_sub">مريح للعينين أثناء الدراسة الليلية</string>
+    <string name="settings_content">المحتوى والبيانات</string>
+    <string name="settings_remote">رابط تحديث المحتوى (JSON)</string>
+    <string name="settings_remote_sub">حدّث الموضوعات والحلول دون إعادة تثبيت التطبيق</string>
+    <string name="settings_update_content">تحديث المحتوى الآن</string>
+    <string name="settings_update_ok">تم تحديث المحتوى بنجاح ✓</string>
+    <string name="settings_update_fail">تعذّر جلب المحتوى، تحقق من الرابط</string>
+    <string name="settings_reminder">تذكير المراجعة</string>
+    <string name="settings_reminder_on">تفعيل التذكير اليومي</string>
+    <string name="settings_reminder_time">وقت التذكير: %1$s</string>
+    <string name="settings_notification_perm">يجب السماح بالإشعارات لتعمل التذكيرات</string>
+    <string name="settings_storage">التخزين</string>
+    <string name="settings_clear_downloads">حذف الملفات المُنزّلة</string>
+    <string name="settings_cleared">تم حذف الملفات المُنزّلة</string>
+    <string name="settings_about">حول التطبيق</string>
+    <string name="settings_about_body">تطبيق تعليمي مجاني يوفر موضوعات بكالوريا الجزائر مع الحلول النموذجية لجميع الشعب.\nالإصدار: %1$s\n\nتنبيه: روابط الملفات في نسخة العرض تجريبية — يمكنك تحديثها من الإعدادات أو ملف content.json.</string>
+
+    <!-- عام -->
+    <string name="back">رجوع</string>
+    <string name="ok">حسناً</string>
+    <string name="year_label">سنة: %1$d</string>
+    <string name="done_badge">مُدرَس</string>
+    <string name="fav_badge">★</string>
+
+    <!-- مزامنة مستودع GitHub -->
+    <string name="settings_github">مستودع GitHub</string>
+    <string name="settings_github_sub">جلب الموضوعات والحلول مباشرة من مستودع ملفات PDF (عام أو خاص)</string>
+    <string name="settings_github_repo_hint">owner/repo أو رابط المستودع الكامل</string>
+    <string name="settings_github_branch_hint">الفرع (main)</string>
+    <string name="settings_github_token_hint">رمز وصول PAT (اختياري للمستودعات الخاصة)</string>
+    <string name="settings_github_sync">استيراد الموضوعات من المستودع</string>
+    <string name="settings_github_syncing">جارٍ فحص المستودع وتصنيف الملفات…</string>
+</resources>

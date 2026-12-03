@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- الوضع النهاري -->
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/primary</item>
+        <item name="android:colorPrimaryDark">@color/primaryDark</item>
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="android:statusBarColor">@color/primaryDark</item>
+        <item name="android:navigationBarColor">?attr/pageBg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowBackground">?attr/pageBg</item>
+        <item name="pageBg">@color/light_pageBg</item>
+        <item name="cardBg">@color/light_cardBg</item>
+        <item name="textMain">@color/light_textMain</item>
+        <item name="textSub">@color/light_textSub</item>
+        <item name="divider">@color/light_divider</item>
+        <item name="chipBg">@color/light_chipBg</item>
+        <item name="headerStart">@color/light_headerStart</item>
+        <item name="headerEnd">@color/light_headerEnd</item>
+        <item name="iconSub">@color/light_iconSub</item>
+        <item name="navInactive">@color/light_navInactive</item>
+    </style>
+
+    <!-- الوضع الليلي (يُطبَّق ديناميكياً من إعدادات التطبيق) -->
+    <style name="AppTheme.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#5B8DEF</item>
+        <item name="android:colorPrimaryDark">#0B1220</item>
+        <item name="android:colorAccent">#5B8DEF</item>
+        <item name="android:statusBarColor">@color/dark_headerStart</item>
+        <item name="android:navigationBarColor">?attr/pageBg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">?attr/pageBg</item>
+        <item name="pageBg">@color/dark_pageBg</item>
+        <item name="cardBg">@color/dark_cardBg</item>
+        <item name="textMain">@color/dark_textMain</item>
+        <item name="textSub">@color/dark_textSub</item>
+        <item name="divider">@color/dark_divider</item>
+        <item name="chipBg">@color/dark_chipBg</item>
+        <item name="headerStart">@color/dark_headerStart</item>
+        <item name="headerEnd">@color/dark_headerEnd</item>
+        <item name="iconSub">@color/dark_iconSub</item>
+        <item name="navInactive">@color/dark_navInactive</item>
+    </style>
+
+
+    <style name="NavItem">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:gravity">center</item>
+        <item name="android:background">?android:attr/selectableItemBackground</item>
+    </style>
+    <style name="NavItemIcon">
+        <item name="android:layout_width">22dp</item>
+        <item name="android:layout_height">22dp</item>
+        <item name="android:tint">?attr/navInactive</item>
+        <item name="android:contentDescription">nav</item>
+    </style>
+    <style name="NavItemLabel">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">?attr/navInactive</item>
+        <item name="android:layout_marginTop">2dp</item>
+    </style>
+</resources>
