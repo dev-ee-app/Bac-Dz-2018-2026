@@ -1,0 +1,6 @@
+// ملف البناء الرئيسي للمشروع
+// AGP 8.11.1 يدعم compileSdk 36 (شرط Google Play منذ أغسطس 2026)
+plugins {
+    id 'com.android.application' version '8.11.1' apply false
+    id 'org.jetbrains.kotlin.android' version '2.1.0' apply false
+}
